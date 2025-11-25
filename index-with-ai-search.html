@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaya Surya E | Market Analyst & GTM Strategist</title>
+    <meta name="description"
+        content="Portfolio of Jaya Surya E, Market Analyst & GTM Strategist specializing in B2B lead generation, competitive intelligence, and private equity research.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">JS<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Overview</a></li>
+                <li><a href="#ai-search">AI Search</a></li>
+                <li><a href="#about">Profile</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact" class="btn-nav">Contact</a></li>
+            </ul>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content" data-aos="fade-right">
+                    <div class="badge">
+                        <i class="fas fa-circle-notch fa-spin"></i> Open to Opportunities
+                    </div>
+                    <h1 class="hero-title">
+                        Data-Driven <br>
+                        <span class="text-gradient">Market Strategy</span>
+                    </h1>
+                    <p class="hero-description">
+                        I transform complex market data into actionable GTM strategies. Specializing in <strong>B2B Lead
+                            Gen</strong>, <strong>Competitive Intelligence</strong>, and <strong>Private Equity
+                            Research</strong>.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn-primary">
+                            <span>View Projects</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn-secondary">
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-num">2+</span>
+                            <span class="stat-label">Years Exp</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num">50+</span>
+                            <span class="stat-label">Enterprise Leads</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num">25%</span>
+                            <span class="stat-label">Conv. Boost</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual" data-aos="fade-left">
+                    <div class="glass-panel main-panel">
+                        <div class="panel-header">
+                            <div class="dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span>Market_Analysis_v2.0</span>
+                        </div>
+                        <div class="panel-body">
+                            <div class="chart-placeholder">
+                                <div class="bar-chart">
+                                    <div class="bar" style="--h: 40%"></div>
+                                    <div class="bar" style="--h: 70%"></div>
+                                    <div class="bar" style="--h: 55%"></div>
+                                    <div class="bar active" style="--h: 85%"></div>
+                                    <div class="bar" style="--h: 60%"></div>
+                                </div>
+                                <div class="chart-info">
+                                    <h4>Growth Projection</h4>
+                                    <p class="positive">+24.5% <i class="fas fa-arrow-up"></i></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-card card-top">
+                        <div class="icon-circle"><i class="fas fa-database"></i></div>
+                        <div class="card-text">
+                            <span>Data Points</span>
+                            <strong>Processed</strong>
+                        </div>
+                    </div>
+                    <div class="floating-card card-bottom">
+                        <div class="icon-circle"><i class="fas fa-globe"></i></div>
+                        <div class="card-text">
+                            <span>Global Reach</span>
+                            <strong>North America & SEA</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI SEARCH SECTION -->
+        <section id="ai-search" class="ai-search-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">AI-Powered Portfolio Search</h2>
+                    <p style="text-align: center; color: var(--text-secondary); margin-top: 10px;">Ask anything about my
+                        experience, skills, or projects using Google Gemini AI</p>
+                </div>
+                <div class="ai-search-box-container glass-panel" data-aos="fade-up" data-aos-delay="100">
+                    <div class="ai-search-header">
+                        <i class="fas fa-brain"></i>
+                        <span>Powered by Google Gemini</span>
+                    </div>
+                    <div class="ai-search-input-wrapper">
+                        <input type="text" id="aiSearchInput"
+                            placeholder="e.g., What's Jaya's experience in market analysis?" />
+                        <button id="aiSearchBtn">
+                            <i class="fas fa-search"></i>
+                            <span>Search</span>
+                        </button>
+                    </div>
+                    <div id="aiSearchResults" class="ai-search-results"></div>
+                    <div class="ai-search-suggestions">
+                        <p>Try asking:</p>
+                        <button class="suggestion-btn" data-query="What is Jaya's experience?">Experience</button>
+                        <button class="suggestion-btn" data-query="What skills does Jaya have?">Skills</button>
+                        <button class="suggestion-btn"
+                            data-query="Tell me about the email automation project">Projects</button>
+                        <button class="suggestion-btn"
+                            data-query="What's Jaya's educational background?">Education</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Professional Profile</h2>
+                </div>
+                <div class="about-card glass-panel" data-aos="fade-up">
+                    <div class="about-grid">
+                        <div class="about-left">
+                            <h3>Jaya Surya E</h3>
+                            <p class="role">Market Analyst & GTM Strategist</p>
+                            <p class="bio">
+                                Results-driven MBA professional with a proven track record in translating complex data
+                                into actionable Go-To-Market (GTM) and sales enablement strategies. My expertise lies in
+                                enterprise-level CRM management, data enrichment, and private equity portfolio research.
+                            </p>
+                            <div class="tags">
+                                <span>MBA Marketing</span>
+                                <span>B.Sc CS</span>
+                                <span>Data Analytics</span>
+                            </div>
+                        </div>
+                        <div class="about-right">
+                            <ul class="feature-list">
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>International Expansion</strong>
+                                        <p>Driving growth in NA & SEA markets.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Strategic Intelligence</strong>
+                                        <p>Using PitchBook, Gartner & Statista.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Tech Savvy</strong>
+                                        <p>HubSpot, Salesforce, Python & SQL.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="expertise" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Tech Stack & Skills</h2>
+                </div>
+                <div class="grid-3">
+                    <div class="skill-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-icon"><i class="fas fa-bullseye"></i></div>
+                        <h3>CRM & Sales</h3>
+                        <div class="skill-tags">
+                            <span>HubSpot</span>
+                            <span>ZoomInfo</span>
+                            <span>Apollo.io</span>
+                            <span>Seamless.ai</span>
+                            <span>Lusha</span>
+                            <span>LinkedIn Sales Nav</span>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-icon"><i class="fas fa-search-dollar"></i></div>
+                        <h3>Market Intel</h3>
+                        <div class="skill-tags">
+                            <span>Crunchbase</span>
+                            <span>PitchBook</span>
+                            <span>Statista</span>
+                            <span>Gartner</span>
+                            <span>SimilarWeb</span>
+                            <span>Tracxn</span>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-icon"><i class="fas fa-chart-pie"></i></div>
+                        <h3>Analytics</h3>
+                        <div class="skill-tags">
+                            <span>Excel (Adv)</span>
+                            <span>Power BI</span>
+                            <span>Tableau</span>
+                            <span>Portfolio Analysis</span>
+                            <span>Benchmarking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                <div class="project-grid">
+                    <div class="project-card glass-panel" data-aos="fade-up">
+                        <div class="project-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Email Automation for Lead Generation</h3>
+                            <p class="project-tech">Power Automate • AI Agents • CRM Integration</p>
+                            <p class="project-desc">
+                                Developed an intelligent email automation system using Microsoft Power Automate and AI
+                                agents to streamline B2B lead generation workflows. The solution automatically qualifies
+                                leads, personalizes outreach, and tracks engagement metrics.
+                            </p>
+                            <ul class="project-highlights">
+                                <li><i class="fas fa-check"></i> Automated lead qualification & scoring</li>
+                                <li><i class="fas fa-check"></i> AI-powered email personalization</li>
+                                <li><i class="fas fa-check"></i> Real-time CRM synchronization</li>
+                                <li><i class="fas fa-check"></i> Increased response rates by 40%</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <h2 class="section-title">Experience Journey</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="date">Sep 2024 - Present</span>
+                            <h3>Accion Labs</h3>
+                            <p class="role">Market Analyst</p>
+                            <ul class="job-details">
+                                <li>Driving international market expansion & enterprise lead gen.</li>
+                                <li>Generated 50+ enterprise leads in NA & SEA.</li>
+                                <li>Improved lead-to-meeting conversion by 25%.</li>
+                                <li>Conducting in-depth PE & portfolio company research.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="date">May 2024 - Aug 2024</span>
+                            <h3>Subex Ltd</h3>
+                            <p class="role">Consultant - Marketing</p>
+                            <ul class="job-details">
+                                <li>Managed regional lead generation for India & SEA.</li>
+                                <li>Supported enterprise sales with product demos.</li>
+                                <li>Collaborated with product teams for customer feedback loops.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="date">Education</span>
+                            <h3>Academic Background</h3>
+                            <div class="education-block">
+                                <strong>MBA (Marketing & HR)</strong>
+                                <p>SJIB Institute of Management Studies (2022)</p>
+                            </div>
+                            <div class="education-block">
+                                <strong>B.Sc Computer Science</strong>
+                                <p>Karpagam Academy of Higher Education (2020)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-box glass-panel" data-aos="zoom-in">
+                    <div class="contact-content">
+                        <h2>Ready to Scale?</h2>
+                        <p>Let's discuss how data-driven strategies can accelerate your business growth.</p>
+                        <div class="contact-links">
+                            <a href="mailto:jaysurya0825@gmail.com" class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>jaysurya0825@gmail.com</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/jay-surya-e-5795b3221" target="_blank"
+                                rel="noopener noreferrer" class="contact-item">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn Profile</span>
+                            </a>
+                            <a href="#" class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Bangalore, India</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Jaya Surya E. Built with <i class="fas fa-heart"></i> & Code.</p>
+        </div>
+    </footer>
+
+    <div class="chatbot-container" id="chatbot">
+        <div class="chatbot-header">
+            <div class="chatbot-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="chatbot-title">
+                <h4>AI Assistant</h4>
+                <p class="status">Online</p>
+            </div>
+            <button class="chatbot-close" id="chatbotClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="message bot-message">
+                <div class="message-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="message-content">
+                    <p>👋 Hi! I'm Jaya's AI assistant powered by Google Gemini. Ask me about his experience, skills, or
+                        projects!</p>
+                    <div class="quick-questions">
+                        <button class="quick-btn" data-question="What is Jaya's experience?">Experience</button>
+                        <button class="quick-btn" data-question="What skills does Jaya have?">Skills</button>
+                        <button class="quick-btn" data-question="Tell me about projects">Projects</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Ask me anything...">
+            <button id="chatbotSend">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-comments"></i>
+        <span class="chatbot-badge">AI</span>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="ai-search.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
